@@ -838,14 +838,6 @@
                 <label for="addBalance">Initial Balance *</label>
                 <input type="number" id="addBalance" name="balance" required placeholder="Enter initial balance" min="0" step="0.01">
             </div>
-            <div class="form-group">
-                <label for="addRole">Role *</label>
-                <select id="addRole" name="role" required>
-                    <option value="">Select Role</option>
-                    <option value="customer">Customer</option>
-                    <option value="admin">Admin</option>
-                </select>
-            </div>
             <div class="modal-buttons-full">
                 <button type="button" class="btn-cancel" onclick="closeAddUserModal()">Cancel</button>
                 <button type="submit" class="btn-submit">Add User</button>
@@ -1157,7 +1149,7 @@
             email: document.getElementById('addEmail').value.trim(),
             password: document.getElementById('addPassword').value.trim(),
             balance: parseFloat(document.getElementById('addBalance').value),
-            role: document.getElementById('addRole').value
+            role: "customer"
         };
 
 
@@ -1199,7 +1191,6 @@
             showMessage('adminMessage', 'User added successfully!', 'success');
             closeAddUserModal();
             loadAllUsers(currentSortBy, currentSortOrder);
-
 
         } catch (error) {
             console.error('Error adding user:', error);

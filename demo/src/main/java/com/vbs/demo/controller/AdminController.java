@@ -77,7 +77,7 @@ public class AdminController {
         historyRepo.save(h1);
 
         History h2 = new History();
-        h2.setDescription("👤 Your account has been successfully created by an administrator. "+admin.getUsername()+"You can now log in and start using Virtual Banking System services ");
+        h2.setDescription("Your account has been successfully created by an administrator. "+admin.getUsername()+"You can now log in and start using Virtual Banking System services ");
         h2.setUserId(user.getId());
         h2.setRole("customer");
         historyRepo.save(h2);
